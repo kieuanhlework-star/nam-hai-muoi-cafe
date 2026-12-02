@@ -3,6 +3,8 @@ const countEl = document.getElementById('cart-count');
 const overlay = document.getElementById('flow-overlay');
 const panel = document.getElementById('flow-panel');
 const productGrid = document.getElementById('product-grid');
+const heroImage = document.getElementById('hero-image');
+const prefooterImage = document.getElementById('prefooter-image');
 let products = [];
 let activeCategory = 'all';
 let editing = null;
@@ -22,7 +24,20 @@ function renderProducts() {
     const image = item.image ? `<img class="product-image" src="${escapeHtml(item.image)}" alt="${escapeHtml(item.name)}">` : '<div class="mini-cup"></div>';
     return `<article class="card" data-category="${escapeHtml(item.category)}"><div class="product-art" style="--art:${art};--drink:${drink}">${image}</div><div class="product-info"><div class="product-title"><h3>${escapeHtml(item.name)}</h3><span class="price">${money(item.price)}</span></div><p>${escapeHtml(item.description)}</p><button class="add" data-id="${escapeHtml(item.id)}">+ Thêm món</button></div></article>`;
   }).join('') || '<p class="menu-empty">Menu đang được cập nhật. Bạn quay lại sau nhé!</p>';
+  productGrid.querySelectorAll('.product-image').forEach(image => image.addEventListener('error', () => {
+    image.replaceWith(Object.assign(document.createElement('div'), { className: 'mini-cup', 'aria-label': 'Ảnh món tạm thời không khả dụng' }));
+  }, { once: true }));
 }
+
+heroImage.addEventListener('error', () => {
+  heroImage.src = 'mascot.svg';
+  heroImage.alt = 'Mascot cà chua đội lá xanh, với khuôn mặt đáng yêu';
+  document.getElementById('hero-art').classList.remove('has-hero-image');
+}, { once: true });
+prefooterImage.addEventListener('error', () => {
+  prefooterImage.src = 'brand-name.svg';
+  prefooterImage.alt = 'Logo năm hai mươi';
+}, { once: true });
 
 async function loadEditableContent() {
   try {
