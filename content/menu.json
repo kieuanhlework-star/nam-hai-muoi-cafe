@@ -1,0 +1,74 @@
+[
+  {
+    "id": "latte",
+    "category": "coffee",
+    "image": "",
+    "name": "Latte",
+    "description": "Espresso đậm đà, sữa mịn và cân bằng.",
+    "price": 7,
+    "orderOptions": ["ice", "milk", "sugar"]
+  },
+  {
+    "id": "matcha-latte",
+    "category": "matcha",
+    "image": "",
+    "name": "Matcha Latte",
+    "description": "Matcha Nhật Bản đánh tay, vị trà thanh mượt.",
+    "price": 7,
+    "orderOptions": ["ice", "milk", "sugar"]
+  },
+  {
+    "id": "tiramisu-latte",
+    "category": "coffee",
+    "image": "",
+    "name": "Tiramisu Latte",
+    "description": "Latte thơm dịu với cảm hứng từ tiramisu.",
+    "price": 8,
+    "orderOptions": ["ice", "milk", "sugar"]
+  },
+  {
+    "id": "blue-coconut-matcha",
+    "category": "matcha",
+    "image": "",
+    "name": "Blue Coconut Matcha",
+    "description": "Matcha mát lành kết hợp vị dừa dịu nhẹ.",
+    "price": 8,
+    "orderOptions": ["ice", "milk", "sugar"]
+  },
+  {
+    "id": "americano",
+    "category": "coffee",
+    "image": "",
+    "name": "Americano",
+    "description": "Espresso và nước nóng, vị cà phê rõ nét.",
+    "price": 5,
+    "orderOptions": ["ice", "sugar"]
+  },
+  {
+    "id": "hojicha-latte",
+    "category": "matcha",
+    "image": "",
+    "name": "Hojicha Latte",
+    "description": "Trà hojicha rang thơm, kết hợp sữa êm dịu.",
+    "price": 7,
+    "orderOptions": ["ice", "milk", "sugar"]
+  },
+  {
+    "id": "japanese-toast",
+    "category": "food",
+    "image": "",
+    "name": "Japanese Toast",
+    "description": "Bánh mì sữa Nhật, trứng, bacon và phô mai.",
+    "price": 12,
+    "orderOptions": []
+  },
+  {
+    "id": "cheesecake",
+    "category": "food",
+    "image": "",
+    "name": "Cheesecake",
+    "description": "Bánh phô mai nướng thủ công, mềm mượt thơm béo.",
+    "price": 8,
+    "orderOptions": []
+  }
+]

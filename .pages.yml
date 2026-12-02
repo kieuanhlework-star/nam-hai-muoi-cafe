@@ -1,0 +1,63 @@
+media:
+  input: uploads
+  output: /nam-hai-muoi-cafe/uploads
+  rename: safe
+
+content:
+  - name: menu
+    label: Menu món ăn & đồ uống
+    type: file
+    path: content/menu.json
+    list: true
+    fields:
+      - name: id
+        label: Mã món
+        type: string
+        required: true
+      - name: category
+        label: Danh mục
+        type: select
+        options:
+          values:
+            - { value: coffee, label: Cà phê }
+            - { value: matcha, label: Matcha & trà }
+            - { value: food, label: Đồ ăn }
+      - name: image
+        label: Ảnh món
+        type: image
+      - name: name
+        label: Tên món
+        type: string
+        required: true
+      - name: description
+        label: Mô tả
+        type: text
+      - name: price
+        label: Giá (USD)
+        type: number
+        required: true
+      - name: orderOptions
+        label: Tùy chọn khi đặt món
+        type: select
+        options:
+          multiple: true
+          values:
+            - { value: ice, label: Mức đá }
+            - { value: milk, label: Loại sữa }
+            - { value: sugar, label: Độ ngọt }
+    view:
+      fields: [name, category, price]
+    operations:
+      delete: false
+
+  - name: site-images
+    label: Ảnh trang chủ
+    type: file
+    path: content/site.json
+    fields:
+      - name: heroImage
+        label: Ảnh header
+        type: image
+      - name: prefooterImage
+        label: Ảnh pre-footer
+        type: image
